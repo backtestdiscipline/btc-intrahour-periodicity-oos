@@ -8,6 +8,8 @@ export GOCACHE="${GOCACHE:-$tmp/gocache}"
 go_bin=${GO_BIN:-/usr/local/go/bin/go}
 mkdir "$tmp/study"
 git -C "$root" archive HEAD | tar -x -C "$tmp/study"
+# The synthetic fixture must not inherit the separate sealed research run.
+rm -rf -- "$tmp/study/.research-platform"
 # The public snapshot resolves its separately supplied sibling platform relatively.
 ln -s "$(cd "$root/../research-platform" && pwd -P)" "$tmp/research-platform"
 cd "$tmp/study"
