@@ -1,0 +1,26 @@
+Bitcoin intrahour volatility periodicity — licensing notices
+
+Copyright 2026 Mikhail Klemin
+
+The original Go source code under study/ and cmd/ in this snapshot, including
+its study-template CLI and input adapter, is licensed under the Apache License,
+Version 2.0; see LICENSE. This grant does not apply to the separately maintained,
+private research-platform repository as a whole. That dependency is not included
+in this snapshot and requires separate authorization.
+
+The Go standard library and toolchain are separate dependencies governed by
+Go's BSD-style license: https://go.dev/LICENSE. No third-party Go modules are
+included in this snapshot apart from the separately supplied research-platform.
+
+The source market data are Binance Vision BTCUSDT spot one-minute archives:
+https://data.binance.vision/?prefix=data/spot/monthly/klines/BTCUSDT/1m/
+Derived results and profiles transform close prices into absolute log returns,
+within-hour normalizations and aggregates. Credit: Binance Vision and Backtest
+Discipline. Covered derived data are offered under CC BY-NC-SA 4.0, subject
+to applicable Binance Vision Dataset Terms and general terms:
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+https://github.com/binance/binance-public-data/blob/master/TERMS_AND_CONDITIONS.md
+
+Apache-2.0 code licensing does not relicense source datasets, retained scientific
+outputs, the paper, or other third-party materials. Raw market archives and the
+paper PDF are not distributed here. Binance has not endorsed this work.
